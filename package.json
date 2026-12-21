@@ -1,0 +1,48 @@
+{
+  "name": "naira-utils",
+  "version": "1.0.0",
+  "description": "Format, parse and spell Nigerian naira amounts. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "naira",
+    "nigeria",
+    "ngn",
+    "money",
+    "currency",
+    "fintech",
+    "format",
+    "parse",
+    "kobo"
+  ],
+  "author": "Abraham Adebisi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abrahamadebisi/naira-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abrahamadebisi/naira-utils/issues"
+  },
+  "homepage": "https://github.com/abrahamadebisi/naira-utils#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
